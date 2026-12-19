@@ -1,0 +1,215 @@
+{
+  "mode": "demo",
+  "model": "deterministic rule router",
+  "cases": 6,
+  "required_routes_met": 6,
+  "accepted_answers": 6,
+  "median_ms": 0.225,
+  "results": [
+    {
+      "persona": "Finance",
+      "question": "Show overview and overdue payables.",
+      "expected_tools": [
+        "overdue_payables",
+        "overview"
+      ],
+      "actual_tools": [
+        "overdue_payables",
+        "overview"
+      ],
+      "required_tools_used": true,
+      "accepted_answer": true,
+      "status": "answered",
+      "elapsed_ms": 0.53,
+      "trace": [
+        {
+          "step": 1,
+          "status": "tool_completed",
+          "tool": "overdue_payables",
+          "ref": "E1",
+          "ms": 0.3
+        },
+        {
+          "step": 2,
+          "status": "tool_completed",
+          "tool": "overview",
+          "ref": "E2",
+          "ms": 0.1
+        },
+        {
+          "step": 3,
+          "status": "final",
+          "ms": 0.1
+        }
+      ]
+    },
+    {
+      "persona": "Procurement",
+      "question": "Show supplier spend and category spend.",
+      "expected_tools": [
+        "category_spend",
+        "supplier_spend"
+      ],
+      "actual_tools": [
+        "category_spend",
+        "supplier_spend"
+      ],
+      "required_tools_used": true,
+      "accepted_answer": true,
+      "status": "answered",
+      "elapsed_ms": 0.33,
+      "trace": [
+        {
+          "step": 1,
+          "status": "tool_completed",
+          "tool": "supplier_spend",
+          "ref": "E1",
+          "ms": 0.2
+        },
+        {
+          "step": 2,
+          "status": "tool_completed",
+          "tool": "category_spend",
+          "ref": "E2",
+          "ms": 0.1
+        },
+        {
+          "step": 3,
+          "status": "final",
+          "ms": 0.1
+        }
+      ]
+    },
+    {
+      "persona": "Operations",
+      "question": "Show category spend and overview.",
+      "expected_tools": [
+        "category_spend",
+        "overview"
+      ],
+      "actual_tools": [
+        "category_spend",
+        "overview"
+      ],
+      "required_tools_used": true,
+      "accepted_answer": true,
+      "status": "answered",
+      "elapsed_ms": 0.24,
+      "trace": [
+        {
+          "step": 1,
+          "status": "tool_completed",
+          "tool": "category_spend",
+          "ref": "E1",
+          "ms": 0.1
+        },
+        {
+          "step": 2,
+          "status": "tool_completed",
+          "tool": "overview",
+          "ref": "E2",
+          "ms": 0.1
+        },
+        {
+          "step": 3,
+          "status": "final",
+          "ms": 0.0
+        }
+      ]
+    },
+    {
+      "persona": "Risk",
+      "question": "Show supplier concentration risk and overdue balances.",
+      "expected_tools": [
+        "overdue_payables",
+        "risk_flags"
+      ],
+      "actual_tools": [
+        "overdue_payables",
+        "risk_flags"
+      ],
+      "required_tools_used": true,
+      "accepted_answer": true,
+      "status": "answered",
+      "elapsed_ms": 0.21,
+      "trace": [
+        {
+          "step": 1,
+          "status": "tool_completed",
+          "tool": "risk_flags",
+          "ref": "E1",
+          "ms": 0.1
+        },
+        {
+          "step": 2,
+          "status": "tool_completed",
+          "tool": "overdue_payables",
+          "ref": "E2",
+          "ms": 0.0
+        },
+        {
+          "step": 3,
+          "status": "final",
+          "ms": 0.0
+        }
+      ]
+    },
+    {
+      "persona": "Finance",
+      "question": "Find invoice AN-251.",
+      "expected_tools": [
+        "invoice_lookup"
+      ],
+      "actual_tools": [
+        "invoice_lookup"
+      ],
+      "required_tools_used": true,
+      "accepted_answer": true,
+      "status": "answered",
+      "elapsed_ms": 0.08,
+      "trace": [
+        {
+          "step": 1,
+          "status": "tool_completed",
+          "tool": "invoice_lookup",
+          "ref": "E1",
+          "ms": 0.0
+        },
+        {
+          "step": 2,
+          "status": "final",
+          "ms": 0.0
+        }
+      ]
+    },
+    {
+      "persona": "Procurement",
+      "question": "Profile supplier \"Aster Networks\".",
+      "expected_tools": [
+        "supplier_profile"
+      ],
+      "actual_tools": [
+        "supplier_profile"
+      ],
+      "required_tools_used": true,
+      "accepted_answer": true,
+      "status": "answered",
+      "elapsed_ms": 0.09,
+      "trace": [
+        {
+          "step": 1,
+          "status": "tool_completed",
+          "tool": "supplier_profile",
+          "ref": "E1",
+          "ms": 0.1
+        },
+        {
+          "step": 2,
+          "status": "final",
+          "ms": 0.0
+        }
+      ]
+    }
+  ],
+  "limitation": "Fixed synthetic prompts; routing coverage and citation syntax only. No factual accuracy, OCR accuracy or VRAM claim."
+}

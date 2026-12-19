@@ -1,0 +1,17 @@
+services:
+  app:
+    build:
+      context: .
+      target: demo
+    env_file: .env
+    environment:
+      APP_MODE: demo
+      PUBLIC_FIXTURE_ONLY: "false"
+      DB_PATH: /app/runtime/demo.sqlite3
+      SEED_DEMO: "true"
+    volumes: ["demodata:/app/runtime"]
+    ports: ["127.0.0.1:8501:8501"]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+volumes:
+  demodata: {}

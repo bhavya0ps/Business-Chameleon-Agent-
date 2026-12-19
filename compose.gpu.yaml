@@ -1,0 +1,6 @@
+# NVIDIA host with Docker GPU support. Donut remains CPU-only.
+services:
+  phi:
+    image: ghcr.io/ggml-org/llama.cpp:server-cuda
+    gpus: all
+    command: ["-m","/models/Phi-3-mini-4k-instruct-q4.gguf","--alias","phi-3-mini","--host","0.0.0.0","--port","8080","-c","4096","-ngl","99","-t","${CPU_THREADS:-4}","--parallel","1"]

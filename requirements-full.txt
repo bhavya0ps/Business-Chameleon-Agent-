@@ -1,0 +1,9 @@
+-r requirements.txt
+-r requirements-core.txt
+neo4j>=5.26,<7
+langchain-core>=0.3.50,<2
+langchain-openai>=0.3.12,<2
+transformers>=4.48,<5
+huggingface-hub>=0.28,<1
+sentencepiece>=0.2,<1
+protobuf>=4,<7

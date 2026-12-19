@@ -1,0 +1,37 @@
+test_demo_personas (tests.test_core.AgentTests.test_demo_personas) ... ok
+test_disallowed_tool (tests.test_core.AgentTests.test_disallowed_tool) ... ok
+test_duplicate_tool_rejected (tests.test_core.AgentTests.test_duplicate_tool_rejected) ... ok
+test_extra_args_rejected (tests.test_core.AgentTests.test_extra_args_rejected) ... ok
+test_fake_citation_rejected (tests.test_core.AgentTests.test_fake_citation_rejected) ... ok
+test_invalid_json (tests.test_core.AgentTests.test_invalid_json) ... ok
+test_lookup_demo (tests.test_core.AgentTests.test_lookup_demo) ... ok
+test_model_failure_reported (tests.test_core.AgentTests.test_model_failure_reported) ... ok
+test_multi_tool_trace (tests.test_core.AgentTests.test_multi_tool_trace) ... ok
+test_no_evidence_final_rejected (tests.test_core.AgentTests.test_no_evidence_final_rejected) ... ok
+test_public_mode_only_fixture (tests.test_core.AgentTests.test_public_mode_only_fixture) ... ok
+test_category_basis (tests.test_core.AnalyticsTests.test_category_basis) ... ok
+test_currency_separation (tests.test_core.AnalyticsTests.test_currency_separation) ... ok
+test_date_scope (tests.test_core.AnalyticsTests.test_date_scope) ... ok
+test_invalid_dates (tests.test_core.AnalyticsTests.test_invalid_dates) ... ok
+test_lookup (tests.test_core.AnalyticsTests.test_lookup) ... ok
+test_overdue_strict_and_partial (tests.test_core.AnalyticsTests.test_overdue_strict_and_partial) ... ok
+test_untrusted_lookup (tests.test_core.AnalyticsTests.test_untrusted_lookup) ... ok
+test_adjustment_needs_reason (tests.test_core.DomainTests.test_adjustment_needs_reason) ... ok
+test_currency_and_quantity (tests.test_core.DomainTests.test_currency_and_quantity) ... ok
+test_date_and_overpayment (tests.test_core.DomainTests.test_date_and_overpayment) ... ok
+test_fixture_reconciles (tests.test_core.DomainTests.test_fixture_reconciles) ... ok
+test_money (tests.test_core.DomainTests.test_money) ... ok
+test_reject_mismatch (tests.test_core.DomainTests.test_reject_mismatch) ... ok
+test_image_read (tests.test_core.OCRTests.test_image_read) ... ok
+test_invalid_type (tests.test_core.OCRTests.test_invalid_type) ... ok
+test_pdf_raster (tests.test_core.OCRTests.test_pdf_raster) ... ok
+test_raw_suggestions_no_culture_guess (tests.test_core.OCRTests.test_raw_suggestions_no_culture_guess) ... ok
+test_duplicates (tests.test_core.StoreTests.test_duplicates) ... ok
+test_fixed_cypher_template (tests.test_core.StoreTests.test_fixed_cypher_template) ... ok
+test_graph_relationships (tests.test_core.StoreTests.test_graph_relationships) ... ok
+test_persistence (tests.test_core.StoreTests.test_persistence) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 0.204s
+
+OK

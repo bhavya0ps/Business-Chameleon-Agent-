@@ -1,0 +1,58 @@
+# Full CPU deployment; add compose.gpu.yaml for NVIDIA acceleration of Phi-3.
+services:
+  neo4j:
+    image: neo4j:5.26-community
+    environment:
+      NEO4J_AUTH: neo4j/${NEO4J_PASSWORD:?Run python tools/setup_env.py}
+      NEO4J_server_memory_heap_initial__size: 512m
+      NEO4J_server_memory_heap_max__size: 1G
+      NEO4J_server_memory_pagecache_size: 512m
+    volumes: ["graphdata:/data"]
+    networks: [private]
+    healthcheck:
+      test: ["CMD-SHELL","cypher-shell -u neo4j -p ${NEO4J_PASSWORD} 'RETURN 1;' >/dev/null 2>&1"]
+      interval: 10s
+      timeout: 8s
+      retries: 20
+  phi:
+    image: ghcr.io/ggml-org/llama.cpp:server
+    command: ["-m","/models/Phi-3-mini-4k-instruct-q4.gguf","--alias","phi-3-mini","--host","0.0.0.0","--port","8080","-c","4096","-ngl","0","-t","${CPU_THREADS:-4}","--parallel","1"]
+    volumes: ["./models:/models:ro"]
+    networks: [private]
+  app:
+    build:
+      context: .
+      target: full
+    env_file: .env
+    environment:
+      APP_MODE: full
+      PUBLIC_FIXTURE_ONLY: "false"
+      NEO4J_URI: bolt://neo4j:7687
+      LLM_URL: http://phi:8080/v1
+      LLM_MODEL: phi-3-mini
+      MODEL_ROOT: /app/models
+      HF_HUB_OFFLINE: "1"
+      TRANSFORMERS_OFFLINE: "1"
+      LANGCHAIN_TRACING_V2: "false"
+      LANGSMITH_TRACING: "false"
+    volumes: ["./models:/app/models:ro"]
+    ports: ["127.0.0.1:8501:8501"]
+    depends_on:
+      neo4j:
+        condition: service_healthy
+      phi:
+        condition: service_started
+    networks: [private,front]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request; urllib.request.urlopen('http://127.0.0.1:8501/_stcore/health',timeout=4)"]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+networks:
+  private:
+    internal: true
+  front: {}
+volumes:
+  graphdata: {}

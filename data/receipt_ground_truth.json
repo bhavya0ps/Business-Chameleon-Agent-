@@ -1,0 +1,36 @@
+[
+  {
+    "filename": "synthetic_receipt_01.pdf",
+    "supplier": "Cedar Training Supplies",
+    "number": "CTS-001",
+    "issued": "2025-12-01",
+    "due": "2025-12-15",
+    "currency": "INR",
+    "description": "Notebook pack",
+    "category": "Office",
+    "quantity": 3,
+    "unit_price": "150.00",
+    "tax": "81.00",
+    "discount": "0.00",
+    "adjustment": "0.00",
+    "total": "531.00",
+    "paid": "0.00"
+  },
+  {
+    "filename": "synthetic_receipt_02.pdf",
+    "supplier": "Maple Demo Logistics",
+    "number": "MDL-002",
+    "issued": "2025-12-02",
+    "due": "2025-12-30",
+    "currency": "INR",
+    "description": "Courier delivery",
+    "category": "Logistics",
+    "quantity": 2,
+    "unit_price": "400.00",
+    "tax": "144.00",
+    "discount": "0.00",
+    "adjustment": "0.00",
+    "total": "944.00",
+    "paid": "0.00"
+  }
+]

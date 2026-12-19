@@ -1,0 +1,1309 @@
+{
+  "mode": "deterministic_fixture_only",
+  "invoice_count": 10,
+  "results": [
+    {
+      "status": "answered",
+      "answer": "Demo evidence summary (not Phi-3):\n[E1] overdue_payables: {\"as_of\": \"2025-12-15\", \"overdue_count\": 4, \"overdue_balance\": \"INR 57,188.00\"}\n[E2] overview: {\"invoice_count\": 8, \"invoiced\": \"INR 102,868.00\", \"paid\": \"INR 32,936.00\", \"outstanding\": \"INR 69,932.00\"}",
+      "persona": "Finance",
+      "mode": "demo",
+      "planner": "deterministic fixture router",
+      "evidence": [
+        {
+          "tool": "overdue_payables",
+          "scope": {
+            "currency": "INR",
+            "start": null,
+            "end": null,
+            "as_of": "2025-12-15"
+          },
+          "summary": {
+            "as_of": "2025-12-15",
+            "overdue_count": 4,
+            "overdue_minor": 5718800,
+            "overdue_balance": "INR 57,188.00"
+          },
+          "matched_count": 4,
+          "records": [
+            {
+              "id": "INV-30f99965fb0621b6",
+              "supplier": "Aster Networks",
+              "number": "AN-251",
+              "issued": "2025-09-03",
+              "due": "2025-10-03",
+              "currency": "INR",
+              "total_minor": 2832000,
+              "paid_minor": 0,
+              "balance_minor": 2832000,
+              "source_name": "AN-251-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-0111af5158eb3388",
+              "supplier": "Blue Harbor Logistics",
+              "number": "BH-106",
+              "issued": "2025-10-15",
+              "due": "2025-11-14",
+              "currency": "INR",
+              "total_minor": 1239000,
+              "paid_minor": 500000,
+              "balance_minor": 739000,
+              "source_name": "BH-106-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-fd399b46e24dbe37",
+              "supplier": "Orchid Office Supply",
+              "number": "OO-128",
+              "issued": "2025-11-04",
+              "due": "2025-12-04",
+              "currency": "INR",
+              "total_minor": 2076800,
+              "paid_minor": 0,
+              "balance_minor": 2076800,
+              "source_name": "OO-128-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-53ba36da5560ee9d",
+              "supplier": "Cloudfern Studio",
+              "number": "CS-910",
+              "issued": "2025-11-10",
+              "due": "2025-12-10",
+              "currency": "INR",
+              "total_minor": 1071000,
+              "paid_minor": 1000000,
+              "balance_minor": 71000,
+              "source_name": "CS-910-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            }
+          ],
+          "source_ids": [
+            "INV-30f99965fb0621b6",
+            "INV-0111af5158eb3388",
+            "INV-fd399b46e24dbe37",
+            "INV-53ba36da5560ee9d"
+          ],
+          "records_truncated": false,
+          "evidence_id": "E1"
+        },
+        {
+          "tool": "overview",
+          "scope": {
+            "currency": "INR",
+            "start": null,
+            "end": null,
+            "as_of": "2025-12-15"
+          },
+          "summary": {
+            "invoice_count": 8,
+            "invoiced_minor": 10286800,
+            "paid_minor": 3293600,
+            "outstanding_minor": 6993200,
+            "invoiced": "INR 102,868.00",
+            "paid": "INR 32,936.00",
+            "outstanding": "INR 69,932.00"
+          },
+          "matched_count": 8,
+          "records": [
+            {
+              "id": "INV-0111af5158eb3388",
+              "supplier": "Blue Harbor Logistics",
+              "number": "BH-106",
+              "issued": "2025-10-15",
+              "due": "2025-11-14",
+              "currency": "INR",
+              "total_minor": 1239000,
+              "paid_minor": 500000,
+              "balance_minor": 739000,
+              "source_name": "BH-106-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-143aacd9a49ce46d",
+              "supplier": "Horizon Facilities",
+              "number": "HF-45",
+              "issued": "2025-12-02",
+              "due": "2026-01-01",
+              "currency": "INR",
+              "total_minor": 613600,
+              "paid_minor": 0,
+              "balance_minor": 613600,
+              "source_name": "HF-45-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-30f99965fb0621b6",
+              "supplier": "Aster Networks",
+              "number": "AN-251",
+              "issued": "2025-09-03",
+              "due": "2025-10-03",
+              "currency": "INR",
+              "total_minor": 2832000,
+              "paid_minor": 0,
+              "balance_minor": 2832000,
+              "source_name": "AN-251-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-53ba36da5560ee9d",
+              "supplier": "Cloudfern Studio",
+              "number": "CS-910",
+              "issued": "2025-11-10",
+              "due": "2025-12-10",
+              "currency": "INR",
+              "total_minor": 1071000,
+              "paid_minor": 1000000,
+              "balance_minor": 71000,
+              "source_name": "CS-910-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-60f0e6f4ff4db441",
+              "supplier": "Aster Networks",
+              "number": "AN-274",
+              "issued": "2025-10-05",
+              "due": "2025-11-04",
+              "currency": "INR",
+              "total_minor": 1416000,
+              "paid_minor": 1416000,
+              "balance_minor": 0,
+              "source_name": "AN-274-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-d93754971d2295a8",
+              "supplier": "Blue Harbor Logistics",
+              "number": "BH-110",
+              "issued": "2025-11-20",
+              "due": "2025-12-20",
+              "currency": "INR",
+              "total_minor": 660800,
+              "paid_minor": 0,
+              "balance_minor": 660800,
+              "source_name": "BH-110-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-e73a8b8692b5823c",
+              "supplier": "Orchid Office Supply",
+              "number": "OO-139",
+              "issued": "2025-12-02",
+              "due": "2026-01-01",
+              "currency": "INR",
+              "total_minor": 377600,
+              "paid_minor": 377600,
+              "balance_minor": 0,
+              "source_name": "OO-139-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-fd399b46e24dbe37",
+              "supplier": "Orchid Office Supply",
+              "number": "OO-128",
+              "issued": "2025-11-04",
+              "due": "2025-12-04",
+              "currency": "INR",
+              "total_minor": 2076800,
+              "paid_minor": 0,
+              "balance_minor": 2076800,
+              "source_name": "OO-128-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            }
+          ],
+          "source_ids": [
+            "INV-0111af5158eb3388",
+            "INV-143aacd9a49ce46d",
+            "INV-30f99965fb0621b6",
+            "INV-53ba36da5560ee9d",
+            "INV-60f0e6f4ff4db441",
+            "INV-d93754971d2295a8",
+            "INV-e73a8b8692b5823c",
+            "INV-fd399b46e24dbe37"
+          ],
+          "records_truncated": false,
+          "evidence_id": "E2"
+        }
+      ],
+      "trace": [
+        {
+          "step": 1,
+          "status": "tool_completed",
+          "tool": "overdue_payables",
+          "ref": "E1",
+          "ms": 0.4
+        },
+        {
+          "step": 2,
+          "status": "tool_completed",
+          "tool": "overview",
+          "ref": "E2",
+          "ms": 0.3
+        },
+        {
+          "step": 3,
+          "status": "final",
+          "ms": 0.1
+        }
+      ],
+      "elapsed_ms": 0.81
+    },
+    {
+      "status": "answered",
+      "answer": "Demo evidence summary (not Phi-3):\n[E1] supplier_spend: {\"supplier_count\": 5, \"top_suppliers\": [{\"supplier\": \"Aster Networks\", \"total_minor\": 4248000, \"invoices\": 2, \"spend\": \"INR 42,480.00\"}, {\"supplier\": \"Orchid Office Supply\", \"total_minor\": 2454400, \"invoices\": 2, \"spend\": \"INR 24,544.00\"}, {\"supplier\": \"Blue Harbor Logistics\", \"total_minor\": 1899800, \"invoices\": 2, \"spend\": \"INR 18,998.00\"}, {\"supplier\": \"Cloudfern Studio\", \"total_minor\": 1071000, \"invoices\": 1, \"spend\": \"INR 10,710.00\"}, {\"supplier\": \"Horizon Facilities\", \"total_minor\": 613600, \"invoices\": 1, \"spend\": \"INR 6,136.00\"}]}\n[E2] category_spend: {\"basis\": \"line items before invoice-level taxes, discount and adjustment\", \"categories\": [{\"category\": \"IT\", \"line_minor\": 3600000, \"line_spend\": \"INR 36,000.00\"}, {\"category\": \"Office\", \"line_minor\": 2080000, \"line_spend\": \"INR 20,800.00\"}, {\"category\": \"Logistics\", \"line_minor\": 1610000, \"line_spend\": \"INR 16,100.00\"}, {\"category\": \"Marketing\", \"line_minor\": 950000, \"line_spend\": \"INR 9,500.00\"}, {\"category\": \"Facilities\", \"line_minor\": 520000, \"line_spend\": \"INR 5,200.00\"}]}",
+      "persona": "Procurement",
+      "mode": "demo",
+      "planner": "deterministic fixture router",
+      "evidence": [
+        {
+          "tool": "supplier_spend",
+          "scope": {
+            "currency": "INR",
+            "start": null,
+            "end": null,
+            "as_of": "2025-12-15"
+          },
+          "summary": {
+            "supplier_count": 5,
+            "top_suppliers": [
+              {
+                "supplier": "Aster Networks",
+                "total_minor": 4248000,
+                "invoices": 2,
+                "spend": "INR 42,480.00"
+              },
+              {
+                "supplier": "Orchid Office Supply",
+                "total_minor": 2454400,
+                "invoices": 2,
+                "spend": "INR 24,544.00"
+              },
+              {
+                "supplier": "Blue Harbor Logistics",
+                "total_minor": 1899800,
+                "invoices": 2,
+                "spend": "INR 18,998.00"
+              },
+              {
+                "supplier": "Cloudfern Studio",
+                "total_minor": 1071000,
+                "invoices": 1,
+                "spend": "INR 10,710.00"
+              },
+              {
+                "supplier": "Horizon Facilities",
+                "total_minor": 613600,
+                "invoices": 1,
+                "spend": "INR 6,136.00"
+              }
+            ]
+          },
+          "matched_count": 8,
+          "records": [
+            {
+              "id": "INV-0111af5158eb3388",
+              "supplier": "Blue Harbor Logistics",
+              "number": "BH-106",
+              "issued": "2025-10-15",
+              "due": "2025-11-14",
+              "currency": "INR",
+              "total_minor": 1239000,
+              "paid_minor": 500000,
+              "balance_minor": 739000,
+              "source_name": "BH-106-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-143aacd9a49ce46d",
+              "supplier": "Horizon Facilities",
+              "number": "HF-45",
+              "issued": "2025-12-02",
+              "due": "2026-01-01",
+              "currency": "INR",
+              "total_minor": 613600,
+              "paid_minor": 0,
+              "balance_minor": 613600,
+              "source_name": "HF-45-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-30f99965fb0621b6",
+              "supplier": "Aster Networks",
+              "number": "AN-251",
+              "issued": "2025-09-03",
+              "due": "2025-10-03",
+              "currency": "INR",
+              "total_minor": 2832000,
+              "paid_minor": 0,
+              "balance_minor": 2832000,
+              "source_name": "AN-251-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-53ba36da5560ee9d",
+              "supplier": "Cloudfern Studio",
+              "number": "CS-910",
+              "issued": "2025-11-10",
+              "due": "2025-12-10",
+              "currency": "INR",
+              "total_minor": 1071000,
+              "paid_minor": 1000000,
+              "balance_minor": 71000,
+              "source_name": "CS-910-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-60f0e6f4ff4db441",
+              "supplier": "Aster Networks",
+              "number": "AN-274",
+              "issued": "2025-10-05",
+              "due": "2025-11-04",
+              "currency": "INR",
+              "total_minor": 1416000,
+              "paid_minor": 1416000,
+              "balance_minor": 0,
+              "source_name": "AN-274-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-d93754971d2295a8",
+              "supplier": "Blue Harbor Logistics",
+              "number": "BH-110",
+              "issued": "2025-11-20",
+              "due": "2025-12-20",
+              "currency": "INR",
+              "total_minor": 660800,
+              "paid_minor": 0,
+              "balance_minor": 660800,
+              "source_name": "BH-110-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-e73a8b8692b5823c",
+              "supplier": "Orchid Office Supply",
+              "number": "OO-139",
+              "issued": "2025-12-02",
+              "due": "2026-01-01",
+              "currency": "INR",
+              "total_minor": 377600,
+              "paid_minor": 377600,
+              "balance_minor": 0,
+              "source_name": "OO-139-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-fd399b46e24dbe37",
+              "supplier": "Orchid Office Supply",
+              "number": "OO-128",
+              "issued": "2025-11-04",
+              "due": "2025-12-04",
+              "currency": "INR",
+              "total_minor": 2076800,
+              "paid_minor": 0,
+              "balance_minor": 2076800,
+              "source_name": "OO-128-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            }
+          ],
+          "source_ids": [
+            "INV-0111af5158eb3388",
+            "INV-143aacd9a49ce46d",
+            "INV-30f99965fb0621b6",
+            "INV-53ba36da5560ee9d",
+            "INV-60f0e6f4ff4db441",
+            "INV-d93754971d2295a8",
+            "INV-e73a8b8692b5823c",
+            "INV-fd399b46e24dbe37"
+          ],
+          "records_truncated": false,
+          "evidence_id": "E1"
+        },
+        {
+          "tool": "category_spend",
+          "scope": {
+            "currency": "INR",
+            "start": null,
+            "end": null,
+            "as_of": "2025-12-15"
+          },
+          "summary": {
+            "basis": "line items before invoice-level taxes, discount and adjustment",
+            "categories": [
+              {
+                "category": "IT",
+                "line_minor": 3600000,
+                "line_spend": "INR 36,000.00"
+              },
+              {
+                "category": "Office",
+                "line_minor": 2080000,
+                "line_spend": "INR 20,800.00"
+              },
+              {
+                "category": "Logistics",
+                "line_minor": 1610000,
+                "line_spend": "INR 16,100.00"
+              },
+              {
+                "category": "Marketing",
+                "line_minor": 950000,
+                "line_spend": "INR 9,500.00"
+              },
+              {
+                "category": "Facilities",
+                "line_minor": 520000,
+                "line_spend": "INR 5,200.00"
+              }
+            ]
+          },
+          "matched_count": 8,
+          "records": [
+            {
+              "id": "INV-0111af5158eb3388",
+              "supplier": "Blue Harbor Logistics",
+              "number": "BH-106",
+              "issued": "2025-10-15",
+              "due": "2025-11-14",
+              "currency": "INR",
+              "total_minor": 1239000,
+              "paid_minor": 500000,
+              "balance_minor": 739000,
+              "source_name": "BH-106-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-143aacd9a49ce46d",
+              "supplier": "Horizon Facilities",
+              "number": "HF-45",
+              "issued": "2025-12-02",
+              "due": "2026-01-01",
+              "currency": "INR",
+              "total_minor": 613600,
+              "paid_minor": 0,
+              "balance_minor": 613600,
+              "source_name": "HF-45-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-30f99965fb0621b6",
+              "supplier": "Aster Networks",
+              "number": "AN-251",
+              "issued": "2025-09-03",
+              "due": "2025-10-03",
+              "currency": "INR",
+              "total_minor": 2832000,
+              "paid_minor": 0,
+              "balance_minor": 2832000,
+              "source_name": "AN-251-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-53ba36da5560ee9d",
+              "supplier": "Cloudfern Studio",
+              "number": "CS-910",
+              "issued": "2025-11-10",
+              "due": "2025-12-10",
+              "currency": "INR",
+              "total_minor": 1071000,
+              "paid_minor": 1000000,
+              "balance_minor": 71000,
+              "source_name": "CS-910-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-60f0e6f4ff4db441",
+              "supplier": "Aster Networks",
+              "number": "AN-274",
+              "issued": "2025-10-05",
+              "due": "2025-11-04",
+              "currency": "INR",
+              "total_minor": 1416000,
+              "paid_minor": 1416000,
+              "balance_minor": 0,
+              "source_name": "AN-274-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-d93754971d2295a8",
+              "supplier": "Blue Harbor Logistics",
+              "number": "BH-110",
+              "issued": "2025-11-20",
+              "due": "2025-12-20",
+              "currency": "INR",
+              "total_minor": 660800,
+              "paid_minor": 0,
+              "balance_minor": 660800,
+              "source_name": "BH-110-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-e73a8b8692b5823c",
+              "supplier": "Orchid Office Supply",
+              "number": "OO-139",
+              "issued": "2025-12-02",
+              "due": "2026-01-01",
+              "currency": "INR",
+              "total_minor": 377600,
+              "paid_minor": 377600,
+              "balance_minor": 0,
+              "source_name": "OO-139-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-fd399b46e24dbe37",
+              "supplier": "Orchid Office Supply",
+              "number": "OO-128",
+              "issued": "2025-11-04",
+              "due": "2025-12-04",
+              "currency": "INR",
+              "total_minor": 2076800,
+              "paid_minor": 0,
+              "balance_minor": 2076800,
+              "source_name": "OO-128-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            }
+          ],
+          "source_ids": [
+            "INV-0111af5158eb3388",
+            "INV-143aacd9a49ce46d",
+            "INV-30f99965fb0621b6",
+            "INV-53ba36da5560ee9d",
+            "INV-60f0e6f4ff4db441",
+            "INV-d93754971d2295a8",
+            "INV-e73a8b8692b5823c",
+            "INV-fd399b46e24dbe37"
+          ],
+          "records_truncated": false,
+          "evidence_id": "E2"
+        }
+      ],
+      "trace": [
+        {
+          "step": 1,
+          "status": "tool_completed",
+          "tool": "supplier_spend",
+          "ref": "E1",
+          "ms": 0.1
+        },
+        {
+          "step": 2,
+          "status": "tool_completed",
+          "tool": "category_spend",
+          "ref": "E2",
+          "ms": 0.1
+        },
+        {
+          "step": 3,
+          "status": "final",
+          "ms": 0.1
+        }
+      ],
+      "elapsed_ms": 0.23
+    },
+    {
+      "status": "answered",
+      "answer": "Demo evidence summary (not Phi-3):\n[E1] category_spend: {\"basis\": \"line items before invoice-level taxes, discount and adjustment\", \"categories\": [{\"category\": \"IT\", \"line_minor\": 3600000, \"line_spend\": \"INR 36,000.00\"}, {\"category\": \"Office\", \"line_minor\": 2080000, \"line_spend\": \"INR 20,800.00\"}, {\"category\": \"Logistics\", \"line_minor\": 1610000, \"line_spend\": \"INR 16,100.00\"}, {\"category\": \"Marketing\", \"line_minor\": 950000, \"line_spend\": \"INR 9,500.00\"}, {\"category\": \"Facilities\", \"line_minor\": 520000, \"line_spend\": \"INR 5,200.00\"}]}\n[E2] overview: {\"invoice_count\": 8, \"invoiced\": \"INR 102,868.00\", \"paid\": \"INR 32,936.00\", \"outstanding\": \"INR 69,932.00\"}",
+      "persona": "Operations",
+      "mode": "demo",
+      "planner": "deterministic fixture router",
+      "evidence": [
+        {
+          "tool": "category_spend",
+          "scope": {
+            "currency": "INR",
+            "start": null,
+            "end": null,
+            "as_of": "2025-12-15"
+          },
+          "summary": {
+            "basis": "line items before invoice-level taxes, discount and adjustment",
+            "categories": [
+              {
+                "category": "IT",
+                "line_minor": 3600000,
+                "line_spend": "INR 36,000.00"
+              },
+              {
+                "category": "Office",
+                "line_minor": 2080000,
+                "line_spend": "INR 20,800.00"
+              },
+              {
+                "category": "Logistics",
+                "line_minor": 1610000,
+                "line_spend": "INR 16,100.00"
+              },
+              {
+                "category": "Marketing",
+                "line_minor": 950000,
+                "line_spend": "INR 9,500.00"
+              },
+              {
+                "category": "Facilities",
+                "line_minor": 520000,
+                "line_spend": "INR 5,200.00"
+              }
+            ]
+          },
+          "matched_count": 8,
+          "records": [
+            {
+              "id": "INV-0111af5158eb3388",
+              "supplier": "Blue Harbor Logistics",
+              "number": "BH-106",
+              "issued": "2025-10-15",
+              "due": "2025-11-14",
+              "currency": "INR",
+              "total_minor": 1239000,
+              "paid_minor": 500000,
+              "balance_minor": 739000,
+              "source_name": "BH-106-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-143aacd9a49ce46d",
+              "supplier": "Horizon Facilities",
+              "number": "HF-45",
+              "issued": "2025-12-02",
+              "due": "2026-01-01",
+              "currency": "INR",
+              "total_minor": 613600,
+              "paid_minor": 0,
+              "balance_minor": 613600,
+              "source_name": "HF-45-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-30f99965fb0621b6",
+              "supplier": "Aster Networks",
+              "number": "AN-251",
+              "issued": "2025-09-03",
+              "due": "2025-10-03",
+              "currency": "INR",
+              "total_minor": 2832000,
+              "paid_minor": 0,
+              "balance_minor": 2832000,
+              "source_name": "AN-251-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-53ba36da5560ee9d",
+              "supplier": "Cloudfern Studio",
+              "number": "CS-910",
+              "issued": "2025-11-10",
+              "due": "2025-12-10",
+              "currency": "INR",
+              "total_minor": 1071000,
+              "paid_minor": 1000000,
+              "balance_minor": 71000,
+              "source_name": "CS-910-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-60f0e6f4ff4db441",
+              "supplier": "Aster Networks",
+              "number": "AN-274",
+              "issued": "2025-10-05",
+              "due": "2025-11-04",
+              "currency": "INR",
+              "total_minor": 1416000,
+              "paid_minor": 1416000,
+              "balance_minor": 0,
+              "source_name": "AN-274-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-d93754971d2295a8",
+              "supplier": "Blue Harbor Logistics",
+              "number": "BH-110",
+              "issued": "2025-11-20",
+              "due": "2025-12-20",
+              "currency": "INR",
+              "total_minor": 660800,
+              "paid_minor": 0,
+              "balance_minor": 660800,
+              "source_name": "BH-110-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-e73a8b8692b5823c",
+              "supplier": "Orchid Office Supply",
+              "number": "OO-139",
+              "issued": "2025-12-02",
+              "due": "2026-01-01",
+              "currency": "INR",
+              "total_minor": 377600,
+              "paid_minor": 377600,
+              "balance_minor": 0,
+              "source_name": "OO-139-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-fd399b46e24dbe37",
+              "supplier": "Orchid Office Supply",
+              "number": "OO-128",
+              "issued": "2025-11-04",
+              "due": "2025-12-04",
+              "currency": "INR",
+              "total_minor": 2076800,
+              "paid_minor": 0,
+              "balance_minor": 2076800,
+              "source_name": "OO-128-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            }
+          ],
+          "source_ids": [
+            "INV-0111af5158eb3388",
+            "INV-143aacd9a49ce46d",
+            "INV-30f99965fb0621b6",
+            "INV-53ba36da5560ee9d",
+            "INV-60f0e6f4ff4db441",
+            "INV-d93754971d2295a8",
+            "INV-e73a8b8692b5823c",
+            "INV-fd399b46e24dbe37"
+          ],
+          "records_truncated": false,
+          "evidence_id": "E1"
+        },
+        {
+          "tool": "overview",
+          "scope": {
+            "currency": "INR",
+            "start": null,
+            "end": null,
+            "as_of": "2025-12-15"
+          },
+          "summary": {
+            "invoice_count": 8,
+            "invoiced_minor": 10286800,
+            "paid_minor": 3293600,
+            "outstanding_minor": 6993200,
+            "invoiced": "INR 102,868.00",
+            "paid": "INR 32,936.00",
+            "outstanding": "INR 69,932.00"
+          },
+          "matched_count": 8,
+          "records": [
+            {
+              "id": "INV-0111af5158eb3388",
+              "supplier": "Blue Harbor Logistics",
+              "number": "BH-106",
+              "issued": "2025-10-15",
+              "due": "2025-11-14",
+              "currency": "INR",
+              "total_minor": 1239000,
+              "paid_minor": 500000,
+              "balance_minor": 739000,
+              "source_name": "BH-106-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-143aacd9a49ce46d",
+              "supplier": "Horizon Facilities",
+              "number": "HF-45",
+              "issued": "2025-12-02",
+              "due": "2026-01-01",
+              "currency": "INR",
+              "total_minor": 613600,
+              "paid_minor": 0,
+              "balance_minor": 613600,
+              "source_name": "HF-45-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-30f99965fb0621b6",
+              "supplier": "Aster Networks",
+              "number": "AN-251",
+              "issued": "2025-09-03",
+              "due": "2025-10-03",
+              "currency": "INR",
+              "total_minor": 2832000,
+              "paid_minor": 0,
+              "balance_minor": 2832000,
+              "source_name": "AN-251-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-53ba36da5560ee9d",
+              "supplier": "Cloudfern Studio",
+              "number": "CS-910",
+              "issued": "2025-11-10",
+              "due": "2025-12-10",
+              "currency": "INR",
+              "total_minor": 1071000,
+              "paid_minor": 1000000,
+              "balance_minor": 71000,
+              "source_name": "CS-910-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-60f0e6f4ff4db441",
+              "supplier": "Aster Networks",
+              "number": "AN-274",
+              "issued": "2025-10-05",
+              "due": "2025-11-04",
+              "currency": "INR",
+              "total_minor": 1416000,
+              "paid_minor": 1416000,
+              "balance_minor": 0,
+              "source_name": "AN-274-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-d93754971d2295a8",
+              "supplier": "Blue Harbor Logistics",
+              "number": "BH-110",
+              "issued": "2025-11-20",
+              "due": "2025-12-20",
+              "currency": "INR",
+              "total_minor": 660800,
+              "paid_minor": 0,
+              "balance_minor": 660800,
+              "source_name": "BH-110-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-e73a8b8692b5823c",
+              "supplier": "Orchid Office Supply",
+              "number": "OO-139",
+              "issued": "2025-12-02",
+              "due": "2026-01-01",
+              "currency": "INR",
+              "total_minor": 377600,
+              "paid_minor": 377600,
+              "balance_minor": 0,
+              "source_name": "OO-139-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-fd399b46e24dbe37",
+              "supplier": "Orchid Office Supply",
+              "number": "OO-128",
+              "issued": "2025-11-04",
+              "due": "2025-12-04",
+              "currency": "INR",
+              "total_minor": 2076800,
+              "paid_minor": 0,
+              "balance_minor": 2076800,
+              "source_name": "OO-128-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            }
+          ],
+          "source_ids": [
+            "INV-0111af5158eb3388",
+            "INV-143aacd9a49ce46d",
+            "INV-30f99965fb0621b6",
+            "INV-53ba36da5560ee9d",
+            "INV-60f0e6f4ff4db441",
+            "INV-d93754971d2295a8",
+            "INV-e73a8b8692b5823c",
+            "INV-fd399b46e24dbe37"
+          ],
+          "records_truncated": false,
+          "evidence_id": "E2"
+        }
+      ],
+      "trace": [
+        {
+          "step": 1,
+          "status": "tool_completed",
+          "tool": "category_spend",
+          "ref": "E1",
+          "ms": 0.1
+        },
+        {
+          "step": 2,
+          "status": "tool_completed",
+          "tool": "overview",
+          "ref": "E2",
+          "ms": 0.1
+        },
+        {
+          "step": 3,
+          "status": "final",
+          "ms": 0.0
+        }
+      ],
+      "elapsed_ms": 0.19
+    },
+    {
+      "status": "answered",
+      "answer": "Demo evidence summary (not Phi-3):\n[E1] risk_flags: {\"flags\": [{\"type\": \"overdue_balance\", \"count\": 4, \"balance\": \"INR 57,188.00\"}], \"note\": \"Rule-based screening only, not fraud detection; no currency conversion.\"}\n[E2] overdue_payables: {\"as_of\": \"2025-12-15\", \"overdue_count\": 4, \"overdue_balance\": \"INR 57,188.00\"}",
+      "persona": "Risk",
+      "mode": "demo",
+      "planner": "deterministic fixture router",
+      "evidence": [
+        {
+          "tool": "risk_flags",
+          "scope": {
+            "currency": "INR",
+            "start": null,
+            "end": null,
+            "as_of": "2025-12-15"
+          },
+          "summary": {
+            "flags": [
+              {
+                "type": "overdue_balance",
+                "count": 4,
+                "balance": "INR 57,188.00"
+              }
+            ],
+            "note": "Rule-based screening only, not fraud detection; no currency conversion."
+          },
+          "matched_count": 8,
+          "records": [
+            {
+              "id": "INV-0111af5158eb3388",
+              "supplier": "Blue Harbor Logistics",
+              "number": "BH-106",
+              "issued": "2025-10-15",
+              "due": "2025-11-14",
+              "currency": "INR",
+              "total_minor": 1239000,
+              "paid_minor": 500000,
+              "balance_minor": 739000,
+              "source_name": "BH-106-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-143aacd9a49ce46d",
+              "supplier": "Horizon Facilities",
+              "number": "HF-45",
+              "issued": "2025-12-02",
+              "due": "2026-01-01",
+              "currency": "INR",
+              "total_minor": 613600,
+              "paid_minor": 0,
+              "balance_minor": 613600,
+              "source_name": "HF-45-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-30f99965fb0621b6",
+              "supplier": "Aster Networks",
+              "number": "AN-251",
+              "issued": "2025-09-03",
+              "due": "2025-10-03",
+              "currency": "INR",
+              "total_minor": 2832000,
+              "paid_minor": 0,
+              "balance_minor": 2832000,
+              "source_name": "AN-251-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-53ba36da5560ee9d",
+              "supplier": "Cloudfern Studio",
+              "number": "CS-910",
+              "issued": "2025-11-10",
+              "due": "2025-12-10",
+              "currency": "INR",
+              "total_minor": 1071000,
+              "paid_minor": 1000000,
+              "balance_minor": 71000,
+              "source_name": "CS-910-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-60f0e6f4ff4db441",
+              "supplier": "Aster Networks",
+              "number": "AN-274",
+              "issued": "2025-10-05",
+              "due": "2025-11-04",
+              "currency": "INR",
+              "total_minor": 1416000,
+              "paid_minor": 1416000,
+              "balance_minor": 0,
+              "source_name": "AN-274-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-d93754971d2295a8",
+              "supplier": "Blue Harbor Logistics",
+              "number": "BH-110",
+              "issued": "2025-11-20",
+              "due": "2025-12-20",
+              "currency": "INR",
+              "total_minor": 660800,
+              "paid_minor": 0,
+              "balance_minor": 660800,
+              "source_name": "BH-110-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-e73a8b8692b5823c",
+              "supplier": "Orchid Office Supply",
+              "number": "OO-139",
+              "issued": "2025-12-02",
+              "due": "2026-01-01",
+              "currency": "INR",
+              "total_minor": 377600,
+              "paid_minor": 377600,
+              "balance_minor": 0,
+              "source_name": "OO-139-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-fd399b46e24dbe37",
+              "supplier": "Orchid Office Supply",
+              "number": "OO-128",
+              "issued": "2025-11-04",
+              "due": "2025-12-04",
+              "currency": "INR",
+              "total_minor": 2076800,
+              "paid_minor": 0,
+              "balance_minor": 2076800,
+              "source_name": "OO-128-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            }
+          ],
+          "source_ids": [
+            "INV-0111af5158eb3388",
+            "INV-143aacd9a49ce46d",
+            "INV-30f99965fb0621b6",
+            "INV-53ba36da5560ee9d",
+            "INV-60f0e6f4ff4db441",
+            "INV-d93754971d2295a8",
+            "INV-e73a8b8692b5823c",
+            "INV-fd399b46e24dbe37"
+          ],
+          "records_truncated": false,
+          "evidence_id": "E1"
+        },
+        {
+          "tool": "overdue_payables",
+          "scope": {
+            "currency": "INR",
+            "start": null,
+            "end": null,
+            "as_of": "2025-12-15"
+          },
+          "summary": {
+            "as_of": "2025-12-15",
+            "overdue_count": 4,
+            "overdue_minor": 5718800,
+            "overdue_balance": "INR 57,188.00"
+          },
+          "matched_count": 4,
+          "records": [
+            {
+              "id": "INV-30f99965fb0621b6",
+              "supplier": "Aster Networks",
+              "number": "AN-251",
+              "issued": "2025-09-03",
+              "due": "2025-10-03",
+              "currency": "INR",
+              "total_minor": 2832000,
+              "paid_minor": 0,
+              "balance_minor": 2832000,
+              "source_name": "AN-251-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-0111af5158eb3388",
+              "supplier": "Blue Harbor Logistics",
+              "number": "BH-106",
+              "issued": "2025-10-15",
+              "due": "2025-11-14",
+              "currency": "INR",
+              "total_minor": 1239000,
+              "paid_minor": 500000,
+              "balance_minor": 739000,
+              "source_name": "BH-106-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-fd399b46e24dbe37",
+              "supplier": "Orchid Office Supply",
+              "number": "OO-128",
+              "issued": "2025-11-04",
+              "due": "2025-12-04",
+              "currency": "INR",
+              "total_minor": 2076800,
+              "paid_minor": 0,
+              "balance_minor": 2076800,
+              "source_name": "OO-128-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            },
+            {
+              "id": "INV-53ba36da5560ee9d",
+              "supplier": "Cloudfern Studio",
+              "number": "CS-910",
+              "issued": "2025-11-10",
+              "due": "2025-12-10",
+              "currency": "INR",
+              "total_minor": 1071000,
+              "paid_minor": 1000000,
+              "balance_minor": 71000,
+              "source_name": "CS-910-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            }
+          ],
+          "source_ids": [
+            "INV-30f99965fb0621b6",
+            "INV-0111af5158eb3388",
+            "INV-fd399b46e24dbe37",
+            "INV-53ba36da5560ee9d"
+          ],
+          "records_truncated": false,
+          "evidence_id": "E2"
+        }
+      ],
+      "trace": [
+        {
+          "step": 1,
+          "status": "tool_completed",
+          "tool": "risk_flags",
+          "ref": "E1",
+          "ms": 0.4
+        },
+        {
+          "step": 2,
+          "status": "tool_completed",
+          "tool": "overdue_payables",
+          "ref": "E2",
+          "ms": 0.1
+        },
+        {
+          "step": 3,
+          "status": "final",
+          "ms": 0.1
+        }
+      ],
+      "elapsed_ms": 0.57
+    },
+    {
+      "status": "answered",
+      "answer": "Demo evidence summary (not Phi-3):\n[E1] invoice_lookup: {\"number\": \"AN-251\", \"matched\": 1, \"invoices\": [{\"id\": \"INV-30f99965fb0621b6\", \"supplier\": \"Aster Networks\", \"number\": \"AN-251\", \"issued\": \"2025-09-03\", \"due\": \"2025-10-03\", \"currency\": \"INR\", \"total_minor\": 2832000, \"paid_minor\": 0, \"balance_minor\": 2832000, \"source_name\": \"AN-251-fixture.json\", \"source_page\": 1, \"source_kind\": \"fixture\"}]}",
+      "persona": "Finance",
+      "mode": "demo",
+      "planner": "deterministic fixture router",
+      "evidence": [
+        {
+          "tool": "invoice_lookup",
+          "scope": {
+            "currency": "INR",
+            "start": null,
+            "end": null,
+            "as_of": "2025-12-15"
+          },
+          "summary": {
+            "number": "AN-251",
+            "matched": 1,
+            "invoices": [
+              {
+                "id": "INV-30f99965fb0621b6",
+                "supplier": "Aster Networks",
+                "number": "AN-251",
+                "issued": "2025-09-03",
+                "due": "2025-10-03",
+                "currency": "INR",
+                "total_minor": 2832000,
+                "paid_minor": 0,
+                "balance_minor": 2832000,
+                "source_name": "AN-251-fixture.json",
+                "source_page": 1,
+                "source_kind": "fixture"
+              }
+            ]
+          },
+          "matched_count": 1,
+          "records": [
+            {
+              "id": "INV-30f99965fb0621b6",
+              "supplier": "Aster Networks",
+              "number": "AN-251",
+              "issued": "2025-09-03",
+              "due": "2025-10-03",
+              "currency": "INR",
+              "total_minor": 2832000,
+              "paid_minor": 0,
+              "balance_minor": 2832000,
+              "source_name": "AN-251-fixture.json",
+              "source_page": 1,
+              "source_kind": "fixture"
+            }
+          ],
+          "source_ids": [
+            "INV-30f99965fb0621b6"
+          ],
+          "records_truncated": false,
+          "evidence_id": "E1"
+        }
+      ],
+      "trace": [
+        {
+          "step": 1,
+          "status": "tool_completed",
+          "tool": "invoice_lookup",
+          "ref": "E1",
+          "ms": 0.1
+        },
+        {
+          "step": 2,
+          "status": "final",
+          "ms": 0.0
+        }
+      ],
+      "elapsed_ms": 0.1
+    }
+  ],
+  "answered": 5
+}
